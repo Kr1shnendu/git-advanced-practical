@@ -1,2 +1,4 @@
 hello from file 3
 welcome here
+modified by feature-2 branch
+
